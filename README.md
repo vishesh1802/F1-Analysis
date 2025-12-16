@@ -8,23 +8,6 @@ A comprehensive machine learning project analyzing Formula 1 race data to predic
 
 ---
 
-## 📋 Table of Contents
-
-- [Overview](#overview)
-- [Features](#features)
-- [Project Structure](#project-structure)
-- [Installation](#installation)
-- [Quick Start](#quick-start)
-- [Usage](#usage)
-- [Results](#results)
-- [Documentation](#documentation)
-- [Technologies Used](#technologies-used)
-- [Project Components](#project-components)
-- [Contributing](#contributing)
-- [License](#license)
-
----
-
 ##  Overview
 
 This project applies machine learning techniques to Formula 1 race data from the 2023 season, addressing three critical problems in motorsports analytics:
@@ -90,7 +73,6 @@ F1 Analysis/
 │
 ├──  F1_Analysis_Project.ipynb          # Jupyter notebook version
 ├──  create_charts.py                   # Visualization script
-├──  powerbi_export.py                  # Power BI data export
 │
 ├──  Data Files/
 │   ├── raw_laps.csv                      # Raw combined data (8,763 laps)
@@ -482,14 +464,5 @@ Contributions are welcome! Areas for improvement:
 This project is open source and available under the MIT License.
 
 ---
-
-
-
-
-
-
----
-
-**Ready to analyze F1 race data? Start with `python f1_project.py`!** 🏎️💨
 
 
